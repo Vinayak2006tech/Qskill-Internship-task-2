@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Explore Events — EventSphere</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "tertiary-fixed-dim": "#ffb784",
+          "surface-variant": "#e0e3e5",
+          "secondary": "#00687a",
+          "surface-container-low": "#f2f4f6",
+          "on-tertiary-fixed": "#301400",
+          "primary-fixed": "#eaddff",
+          "tertiary": "#7d3d00",
+          "surface-dim": "#d8dadc",
+          "primary-container": "#7c3aed",
+          "on-tertiary": "#ffffff",
+          "surface": "#f7f9fb",
+          "surface-container": "#eceef0",
+          "surface-container-highest": "#e0e3e5",
+          "on-secondary-fixed-variant": "#004e5c",
+          "primary": "#630ed4",
+          "surface-tint": "#732ee4",
+          "secondary-fixed": "#acedff",
+          "on-primary-fixed": "#25005a",
+          "error": "#ba1a1a",
+          "on-surface-variant": "#4a4455",
+          "surface-bright": "#f7f9fb",
+          "on-tertiary-fixed-variant": "#713700",
+          "on-secondary-fixed": "#001f26",
+          "error-container": "#ffdad6",
+          "inverse-on-surface": "#eff1f3",
+          "surface-container-high": "#e6e8ea",
+          "outline": "#7b7487",
+          "on-secondary-container": "#006172",
+          "tertiary-container": "#a15100",
+          "secondary-fixed-dim": "#4cd7f6",
+          "tertiary-fixed": "#ffdcc6",
+          "surface-container-lowest": "#ffffff",
+          "on-primary-fixed-variant": "#5a00c6",
+          "outline-variant": "#ccc3d8",
+          "on-surface": "#191c1e",
+          "on-primary": "#ffffff",
+          "on-tertiary-container": "#ffe0cd",
+          "on-primary-container": "#ede0ff",
+          "on-error": "#ffffff",
+          "primary-fixed-dim": "#d2bbff",
+          "secondary-container": "#57dffe",
+          "inverse-surface": "#2d3133",
+          "on-background": "#191c1e",
+          "background": "#f7f9fb",
+          "on-secondary": "#ffffff",
+          "on-error-container": "#93000a",
+          "inverse-primary": "#d2bbff"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "2rem",
+          "space-xl": "2.5rem",
+          "space-lg": "1.5rem",
+          "space-md": "1rem",
+          "space-sm": "0.5rem",
+          "gutter": "1.5rem",
+          "space-xs": "0.25rem"
+        },
+        "fontFamily": {
+          "body-md": [
+            "Inter"
+          ],
+          "display-lg-mobile": [
+            "Space Grotesk"
+          ],
+          "headline-lg-mobile": [
+            "Space Grotesk"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "Space Grotesk"
+          ],
+          "label-md": [
+            "Inter"
+          ],
+          "headline-sm": [
+            "Space Grotesk"
+          ],
+          "display-lg": [
+            "Space Grotesk"
+          ],
+          "headline-md": [
+            "Space Grotesk"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "label-lg": [
+            "Inter"
+          ]
+        },
+        "fontSize": {
+          "body-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "letterSpacing": "0em",
+              "fontWeight": "400"
+            }
+          ],
+          "display-lg-mobile": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "0em",
+              "fontWeight": "400"
+            }
+          ],
+          "body-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.005em",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.03em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "-0.005em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg": [
+            "48px",
+            {
+              "lineHeight": "56px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "500"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script>
+<style>
+    .glass-card {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 4px 20px rgba(25, 28, 30, 0.04);
+    }
+    .glass-card:hover {
+      box-shadow: 0 12px 32px rgba(99, 14, 212, 0.12);
+    }
+    .ambient-orb-violet {
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.08) 0%, rgba(247, 249, 251, 0) 70%);
+    }
+    .ambient-orb-cyan {
+      background: radial-gradient(circle, rgba(0, 104, 122, 0.07) 0%, rgba(247, 249, 251, 0) 70%);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen flex flex-col relative overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Ambient Background Glows -->
+<div class="pointer-events-none fixed inset-0 overflow-hidden z-0">
+<div class="ambient-orb-violet absolute -top-40 -left-40 w-[640px] h-[640px] rounded-full"></div>
+<div class="ambient-orb-cyan absolute top-1/3 -right-40 w-[560px] h-[560px] rounded-full"></div>
+<div class="ambient-orb-violet absolute -bottom-48 left-1/3 w-[500px] h-[500px] rounded-full opacity-70"></div>
+</div>
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-md border-b border-outline-variant/40 shadow-sm">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-margin py-space-md">
+<!-- Brand Logo -->
+<a class="flex items-center gap-space-sm font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight" href="#">
+<span class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary-container to-secondary flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">blur_on</span>
+</span>
+<span>EventSphere</span>
+</a>
+<!-- Navigation Links -->
+<nav class="hidden md:flex items-center gap-space-xl">
+<a class="text-secondary border-b-2 border-secondary pb-1 font-label-lg text-label-lg transition-colors duration-200 active:scale-95" href="#">Explore Events</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface transition-colors duration-200 active:scale-95" href="#">Create Event</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface transition-colors duration-200 active:scale-95" href="#">My Dashboard</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface transition-colors duration-200 active:scale-95" href="#">Admin Panel</a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-space-md">
+<button class="px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-200 active:scale-95" type="button">Login</button>
+<button class="px-space-lg py-space-sm rounded-lg font-label-lg text-label-lg bg-gradient-to-r from-primary-container to-secondary text-on-primary hover:shadow-lg transition-all duration-200 active:scale-95" type="button">Register</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="relative z-10 flex-1 w-full max-w-7xl mx-auto px-margin py-space-xl">
+<!-- Page Header -->
+<section class="mb-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<div class="inline-flex items-center gap-space-xs px-3 py-1 rounded-full bg-primary-fixed/60 border border-primary/20 text-primary font-label-md text-label-md mb-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span>Curated Experiences</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight">Explore Upcoming Events</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-xs max-w-2xl">
+            Discover conferences, design summits, and live workshops hosted by industry pioneers around the world.
+          </p>
+</div>
+<div class="text-on-surface-variant font-label-lg text-label-lg">
+          Showing <span class="text-secondary font-semibold" id="event-count">6</span> events
+        </div>
+</div>
+<!-- Glassmorphism Search & Filter Bar -->
+<div class="glass-card rounded-xl border border-outline-variant/50 p-space-md">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md items-center">
+<!-- Search Input -->
+<div class="md:col-span-5 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/60 text-on-surface placeholder-on-surface-variant/70 font-body-sm text-body-sm focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all" id="search-input" placeholder="Search events, topics, or speakers..." type="text"/>
+</div>
+<!-- Date Filter -->
+<div class="md:col-span-3 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">calendar_today</span>
+<select class="w-full pl-10 pr-8 py-2.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/60 text-on-surface font-body-sm text-body-sm focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all appearance-none cursor-pointer" id="date-filter">
+<option value="all">All Dates</option>
+<option value="this-week">This Week</option>
+<option value="this-month">This Month</option>
+<option value="next-month">Next Month</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Location Filter -->
+<div class="md:col-span-3 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">location_on</span>
+<select class="w-full pl-10 pr-8 py-2.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/60 text-on-surface font-body-sm text-body-sm focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all appearance-none cursor-pointer" id="location-filter">
+<option value="all">All Locations</option>
+<option value="San Francisco">San Francisco, CA</option>
+<option value="New York">New York, NY</option>
+<option value="London">London, UK</option>
+<option value="Tokyo">Tokyo, JP</option>
+<option value="Virtual">Virtual</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Clear Filters Button -->
+<div class="md:col-span-1 flex justify-end">
+<button class="w-full md:w-auto px-space-md py-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container border border-outline-variant/60 text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-all active:scale-95" id="clear-filters" title="Clear all filters" type="button">
+<span class="material-symbols-outlined text-[18px]">filter_alt_off</span>
+<span class="md:hidden">Clear</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 3-Column Event Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter" id="events-grid">
+<!-- Event Card 1 -->
+<article class="event-card glass-card rounded-xl border border-outline-variant/40 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-secondary/40" data-date="this-week" data-location="San Francisco" data-title="Nebula AI &amp; Spatial Computing Summit">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A futuristic technology conference stage illuminated by deep navy ambient lighting, glowing violet and cyan holographic projections, and sleek glassmorphic architectural panels. A diverse audience watches a keynote speaker in a modern dark-themed auditorium, evoking sophistication, innovation, and high-tech anticipation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvZnJk2weZLpoFR05fjKoLle6MmoECJNsVZNFqcnRhSJM32WuGWEHgmIupceme-v8UZCa7h9EjtHCpfob4xwzZj0JZqvAiMnD5zAgQws6iBiFwpw2r80hgJE6xQsjjoreOidhXa-U2SadCYLdRx21309X5SXLLyxxVLTqgwgaY2aiiDvj01k3Mr7XXLSBOg0lLJeEKSS4mqHJ3pLIIr__JI0zr7tgm9bJV8xBvbw"/>
+<span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md border border-secondary/30 text-secondary font-label-md text-label-md shadow-sm">
+            14 seats left
+          </span>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Nebula AI &amp; Spatial Computing Summit</h2>
+<div class="space-y-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>May 18, 2025</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">schedule</span>
+<span>09:30 AM – 05:00 PM PDT</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">location_on</span>
+<span>Moscone West, San Francisco</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-outline-variant/40 flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">$249</span>
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Event Card 2 -->
+<article class="event-card glass-card rounded-xl border border-outline-variant/40 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-secondary/40" data-date="this-month" data-location="New York" data-title="Glass &amp; Grid: Modern UI Systems">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="An upscale creative design workshop in a contemporary New York loft at dusk. Designers collaborate around glowing dark-mode monitors displaying translucent glassmorphic interfaces with violet and cyan accents, surrounded by soft ambient neon lighting and minimalist glass furniture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0-dkooQAFyGQ2AXSt1InNHYp05Edo2aVbTEgK0aHuTncdPvOk_k_AHNwTDDvpwwejPAQ0V50-QeW8LSKxvaRtypOdS0z9A-S54Y9zqA0g1Fx6MlX4mgdrNf9wp_-H11g-l1NMvsa_Cj3cUCb1zU4QDFF6DXsnkl6Bo14v82jXOrfKCXwgLxI9ehkvQNfwHwlVyTuEJOugo5drgXxLmffyWYgWvln0tZ_8jfxdSg"/>
+<span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md border border-primary/30 text-primary font-label-md text-label-md shadow-sm">
+            8 seats left
+          </span>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Glass &amp; Grid: Modern UI Systems</h2>
+<div class="space-y-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>May 24, 2025</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">schedule</span>
+<span>01:00 PM – 06:30 PM EDT</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">location_on</span>
+<span>SoHo Design Lab, New York</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-outline-variant/40 flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">$180</span>
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Event Card 3 -->
+<article class="event-card glass-card rounded-xl border border-outline-variant/40 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-secondary/40" data-date="this-week" data-location="London" data-title="Global FinTech &amp; Web3 Forum">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A sleek corporate financial summit inside a modern glass atrium in London at night. Deep navy shadows contrast with luminous cyan and violet data visualization screens, creating an atmosphere of executive precision, digital transformation, and global connectivity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1FwseqjA4eawAclotS23yfrzNjyE-6DcJtLz8rwZ1tX2Q7jAZDTIfjx4yuvb8vwIA70OBNSbV5Fjudih9nWNZbkYlJRXZAOqnco75t4jS_h8sbmLQ6gOnn-K2Ss5JRePlPkmtcxNlDRKj8l0Qb-G0yU9Ny4v37qeEgn0o37kehDcrKdxu_DVzjT9hO3H3mHvwt9_oluDR9rlzVFsNsmsXWk2SfZzBVZryousfZg"/>
+<span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md border border-secondary/30 text-secondary font-label-md text-label-md shadow-sm">
+            32 seats left
+          </span>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Global FinTech &amp; Web3 Forum</h2>
+<div class="space-y-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>May 19, 2025</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">schedule</span>
+<span>08:30 AM – 04:00 PM BST</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">location_on</span>
+<span>The Shard, London</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-outline-variant/40 flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">$320</span>
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Event Card 4 -->
+<article class="event-card glass-card rounded-xl border border-outline-variant/40 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-secondary/40" data-date="next-month" data-location="Tokyo" data-title="Tokyo Interactive Media Expo">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="An immersive digital art and interactive media exhibition in Tokyo featuring floating 3D geometric light sculptures. The dark navy gallery space is bathed in soft violet and electric cyan glows, showcasing cutting-edge projection mapping and futuristic architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdR2c6DTlvI0wRAqiDuWUdQvhK4JhMAnLcCubFlYspYcWXBKEilVFk2RxmQb1ssZwq_pqNrteA6L9-e0KQpLNCYNENxC5oQDf0J8yl3vk2R5QlRqatAg6J7Y3gNtWGqqwUgmhD3UFxnvvpPx0WlBuf-bl73Cm-SWz_FBMDziJbJSARDdivHE_U2-i9t4vroaC_m5rhy79h0pbacsVBevf1b1mQpsMG8rbCB0p7mw"/>
+<span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md border border-tertiary/30 text-tertiary font-label-md text-label-md shadow-sm">
+            4 seats left
+          </span>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Tokyo Interactive Media Expo</h2>
+<div class="space-y-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>June 12, 2025</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">schedule</span>
+<span>10:00 AM – 07:00 PM JST</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">location_on</span>
+<span>Roppongi Hills, Tokyo</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-outline-variant/40 flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">$195</span>
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Event Card 5 -->
+<article class="event-card glass-card rounded-xl border border-outline-variant/40 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-secondary/40" data-date="this-month" data-location="Virtual" data-title="Cloud-Native Architecture Live">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A sleek virtual broadcast studio setup with floating translucent holographic dashboards, glowing cyan network nodes, and deep navy atmospheric lighting. Designed for a global developer livestream, blending high-contrast modern minimalism with futuristic cloud infrastructure visuals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTLLjafUlF7KoWmAdVcpbm3RdLsed5wIqBNxQsvv3w3EXs2w0B2DQ8EjMrXJkKgzpQhVYTaPGP4P4tGQMsVLfIgXSuBbbEhZZVwEBEgmTF1RHn4C2n7IMRT6GIdMCOHQrPtet3RduvoFADmiSkKGGjcY0wFHW-kTOIhFZiB-BEB8dXSpdYNPmYJzC5LNmfQ001Ln2bVhzDUDjW18hY5SfkJqo_AHCfz-fX10jWhA"/>
+<span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md border border-secondary/30 text-secondary font-label-md text-label-md shadow-sm">
+            65 seats left
+          </span>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Cloud-Native Architecture Live</h2>
+<div class="space-y-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>May 29, 2025</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">schedule</span>
+<span>11:00 AM – 03:00 PM UTC</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">location_on</span>
+<span>Virtual Livestream</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-outline-variant/40 flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-secondary">Free</span>
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Event Card 6 -->
+<article class="event-card glass-card rounded-xl border border-outline-variant/40 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-secondary/40" data-date="next-month" data-location="San Francisco" data-title="Creative Directors Roundtable">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="An intimate evening executive roundtable in a glass-walled San Francisco penthouse overlooking the bay lights. Soft violet and cyan ambient lighting reflects off a dark conference table, creating a premium, sophisticated atmosphere for creative leadership." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqW0YKXB77u36S8uGxYq8rilTsuqRYPZbm6hJFXtKxNBqI-3vu5-zAG2MuX4BkHpp2zhmKGYRaYcK0cUH5ME87F3mFED-ZXzWBDEyuqSJ8WX9u141Rt5Aj-SXb67LKTYKx3S44cQ11r9JHAO29hkRQFT--pd8uezSaX85v9R0J1VBtZhwTCng5q2Khumlty8xg0keMgfvPrLeYqOTcRpFLEch5sVI6sQC0NmFyIg"/>
+<span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md border border-primary/30 text-primary font-label-md text-label-md shadow-sm">
+            11 seats left
+          </span>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between gap-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Creative Directors Roundtable</h2>
+<div class="space-y-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>June 05, 2025</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">schedule</span>
+<span>06:00 PM – 09:00 PM PDT</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">location_on</span>
+<span>Salesforce Tower, San Francisco</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-outline-variant/40 flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">$150</span>
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</section>
+<!-- Empty State (Hidden by default) -->
+<div class="hidden glass-card rounded-xl border border-outline-variant/50 p-space-xl text-center my-space-xl" id="empty-state">
+<span class="material-symbols-outlined text-[48px] text-on-surface-variant mb-space-sm">event_busy</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">No matching events found</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">Try adjusting your search keywords, date, or location filters.</p>
+<button class="px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:opacity-90 transition-opacity" id="empty-clear-btn" type="button">
+        Reset Filters
+      </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="relative z-10 w-full bg-surface-container-low border-t border-outline-variant/40">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-margin py-space-lg gap-space-md">
+<div class="flex flex-col md:flex-row items-center gap-space-md">
+<span class="font-headline-sm text-headline-sm text-on-surface">EventSphere</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">© 2025 EventSphere. All rights reserved.</span>
+</div>
+<nav class="flex flex-wrap justify-center items-center gap-space-lg">
+<a class="text-secondary font-body-sm text-body-sm hover:text-on-surface transition-colors duration-200 active:scale-95" href="#">Explore Events</a>
+<a class="text-on-surface-variant font-body-sm text-body-sm hover:text-on-surface transition-colors duration-200 active:scale-95" href="#">Create Event</a>
+<a class="text-on-surface-variant font-body-sm text-body-sm hover:text-on-surface transition-colors duration-200 active:scale-95" href="#">My Dashboard</a>
+<a class="text-on-surface-variant font-body-sm text-body-sm hover:text-on-surface transition-colors duration-200 active:scale-95" href="#">Admin Panel</a>
+</nav>
+</div>
+</footer>
+<!-- Interactive Filtering Script -->
+<script>
+    (function () {
+      const searchInput = document.getElementById('search-input');
+      const dateFilter = document.getElementById('date-filter');
+      const locationFilter = document.getElementById('location-filter');
+      const clearBtn = document.getElementById('clear-filters');
+      const emptyClearBtn = document.getElementById('empty-clear-btn');
+      const cards = document.querySelectorAll('.event-card');
+      const eventCount = document.getElementById('event-count');
+      const emptyState = document.getElementById('empty-state');
+      const eventsGrid = document.getElementById('events-grid');
+
+      function filterEvents() {
+        const query = searchInput.value.trim().toLowerCase();
+        const selectedDate = dateFilter.value;
+        const selectedLocation = locationFilter.value;
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const title = card.getAttribute('data-title').toLowerCase();
+          const date = card.getAttribute('data-date');
+          const location = card.getAttribute('data-location');
+
+          const matchesSearch = !query || title.includes(query) || location.toLowerCase().includes(query);
+          const matchesDate = selectedDate === 'all' || date === selectedDate;
+          const matchesLocation = selectedLocation === 'all' || location === selectedLocation;
+
+          if (matchesSearch && matchesDate && matchesLocation) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        eventCount.textContent = visibleCount;
+        if (visibleCount === 0) {
+          eventsGrid.classList.add('hidden');
+          emptyState.classList.remove('hidden');
+        } else {
+          eventsGrid.classList.remove('hidden');
+          emptyState.classList.add('hidden');
+        }
+      }
+
+      function resetFilters() {
+        searchInput.value = '';
+        dateFilter.value = 'all';
+        locationFilter.value = 'all';
+        filterEvents();
+      }
+
+      searchInput.addEventListener('input', filterEvents);
+      dateFilter.addEventListener('change', filterEvents);
+      locationFilter.addEventListener('change', filterEvents);
+      clearBtn.addEventListener('click', resetFilters);
+      emptyClearBtn.addEventListener('click', resetFilters);
+    })();
+  </script>
+</body></html>
