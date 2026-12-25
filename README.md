@@ -166,3 +166,4 @@ All admin endpoints require `role === "admin"`.
 | `PATCH` | `/api/admin/events/:id/approve` | Admin | Approve a pending event (`status: "approved"`). |
 | `PATCH` | `/api/admin/events/:id/reject` | Admin | Reject a pending event (`status: "rejected"`). |
 # Qskill-Internship-task-2
+# Qskill-Internship-task-2
